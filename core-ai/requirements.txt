@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langgraph
+langchain-openai
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+redis
+docker
+sqlalchemy
+psycopg2-binary
+rich
