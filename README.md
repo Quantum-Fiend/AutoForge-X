@@ -132,6 +132,6 @@ AutoForge-X/
 <div align="center">
 
 Built for the next generation of engineers.  
-Made with ❤️ by **[Your Name/Team]**
+Made with ❤️ by **Tushar Singh Bisht**
 
 </div>
